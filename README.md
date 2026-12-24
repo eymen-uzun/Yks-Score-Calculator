@@ -56,7 +56,7 @@ Installation and Usage
 
 Clone the repository:
 
-git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+git clone https://github.com/eymen-uzun/Yks-Score-Calculator.git
 
 Navigate to the project directory:
 
